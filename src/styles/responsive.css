@@ -1,0 +1,381 @@
+/* Адаптивные стили для различных устройств */
+
+/* Базовые адаптивные утилиты */
+@media (max-width: 1024px) {
+  .lg-hidden {
+    display: none !important;
+  }
+  
+  .lg-full-width {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .md-hidden {
+    display: none !important;
+  }
+  
+  .md-full-width {
+    width: 100% !important;
+  }
+  
+  .md-text-sm {
+    font-size: 0.875rem !important;
+  }
+  
+  .md-p-2 {
+    padding: 0.5rem !important;
+  }
+  
+  .md-grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+  }
+  
+  .md-grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .sm-hidden {
+    display: none !important;
+  }
+  
+  .sm-full-width {
+    width: 100% !important;
+  }
+  
+  .sm-text-xs {
+    font-size: 0.75rem !important;
+  }
+  
+  .sm-p-1 {
+    padding: 0.25rem !important;
+  }
+  
+  .sm-space-x-1 > * + * {
+    margin-left: 0.25rem !important;
+  }
+  
+  .sm-space-y-1 > * + * {
+    margin-top: 0.25rem !important;
+  }
+}
+
+/* Специфичные адаптивные компоненты */
+
+/* Заголовок */
+@media (max-width: 768px) {
+  .header-mobile {
+    padding: 0.75rem 1rem;
+  }
+  
+  .header-title {
+    font-size: 1.125rem;
+  }
+  
+  .header-subtitle {
+    display: none;
+  }
+}
+
+/* Сайдбар */
+@media (max-width: 1024px) {
+  .sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 40;
+  }
+  
+  .sidebar-mobile {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 320px;
+    max-width: 85vw;
+    z-index: 50;
+  }
+}
+
+@media (max-width: 640px) {
+  .sidebar-mobile {
+    width: 280px;
+  }
+  
+  .sidebar-section-header {
+    padding: 0.75rem;
+    font-size: 0.875rem;
+  }
+  
+  .sidebar-content {
+    padding: 0.75rem;
+  }
+}
+
+/* Нижняя панель */
+@media (max-width: 768px) {
+  .bottom-panel-mobile {
+    padding: 0.75rem;
+  }
+  
+  .bottom-panel-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  
+  .bottom-panel-tabs {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  
+  .bottom-panel-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .bottom-panel-tab {
+    flex-shrink: 0;
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bottom-panel-stats {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  
+  .bottom-panel-stat {
+    padding: 0.75rem;
+  }
+  
+  .bottom-panel-stat-value {
+    font-size: 1rem;
+  }
+  
+  .bottom-panel-stat-label {
+    font-size: 0.75rem;
+  }
+}
+
+/* Плавающая кнопка действий */
+@media (max-width: 768px) {
+  .fab-container {
+    bottom: 1rem;
+    right: 1rem;
+  }
+  
+  .fab-button {
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .fab-actions {
+    bottom: 4rem;
+    right: 0;
+  }
+  
+  .fab-action {
+    padding: 0.75rem;
+  }
+  
+  .fab-label {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.75rem;
+  }
+}
+
+/* Рекомендации */
+@media (max-width: 768px) {
+  .recommendations-panel {
+    padding: 1rem;
+  }
+  
+  .recommendation-card {
+    padding: 1rem;
+  }
+  
+  .recommendation-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  
+  .recommendation-actions {
+    width: 100%;
+    justify-content: stretch;
+  }
+  
+  .recommendation-button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .recommendation-metrics {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .recommendation-lights-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
+
+/* Прогресс индикатор */
+@media (max-width: 640px) {
+  .progress-indicator {
+    padding: 0.75rem;
+  }
+  
+  .progress-step {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .progress-step-content {
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+  
+  .progress-arrow {
+    display: none;
+  }
+}
+
+/* Быстрые настройки */
+@media (max-width: 640px) {
+  .quick-settings-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  
+  .quick-setting-button {
+    padding: 1rem;
+  }
+  
+  .quick-setting-additional {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 3D сцена */
+@media (max-width: 768px) {
+  .scene-container {
+    height: calc(100vh - 120px); /* Учитываем высоту заголовка и нижней панели */
+  }
+}
+
+@media (max-width: 640px) {
+  .scene-container {
+    height: calc(100vh - 100px);
+  }
+}
+
+/* Уведомления */
+@media (max-width: 640px) {
+  .notifications-container {
+    top: 4rem;
+    right: 0.5rem;
+    left: 0.5rem;
+    max-width: none;
+  }
+  
+  .notification {
+    margin: 0;
+    border-radius: 0.5rem;
+  }
+  
+  .notification-content {
+    padding: 0.75rem;
+  }
+  
+  .notification-title {
+    font-size: 0.875rem;
+  }
+  
+  .notification-message {
+    font-size: 0.75rem;
+  }
+}
+
+/* Загрузочный оверлей */
+@media (max-width: 640px) {
+  .loading-overlay-content {
+    padding: 1rem;
+    margin: 1rem;
+  }
+  
+  .loading-title {
+    font-size: 1rem;
+  }
+  
+  .loading-message {
+    font-size: 0.875rem;
+  }
+}
+
+/* Утилиты для сенсорных устройств */
+@media (hover: none) and (pointer: coarse) {
+  .touch-friendly {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  .hover-effects:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  
+  .button-press:active {
+    transform: scale(0.95);
+    transition: transform 0.1s ease-in-out;
+  }
+}
+
+/* Высокие экраны */
+@media (min-height: 800px) {
+  .tall-screen-spacing {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
+
+/* Широкие экраны */
+@media (min-width: 1920px) {
+  .wide-screen-container {
+    max-width: 1800px;
+    margin: 0 auto;
+  }
+  
+  .wide-screen-sidebar {
+    width: 400px;
+  }
+}
+
+/* Темная тема для системных настроек */
+@media (prefers-color-scheme: dark) {
+  .system-dark {
+    color-scheme: dark;
+  }
+}
+
+/* Уменьшенная анимация для пользователей с ограниченными возможностями */
+@media (prefers-reduced-motion: reduce) {
+  .respect-motion-preference {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .respect-motion-preference * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
